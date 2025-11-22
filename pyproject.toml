@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face2face-web"
+version = "1.0.0"
+description="Face swapping web application with AI technology"
+requires-python = ">=3.10"
+authors = [
+    { name = "Nemish Sapara" }
+]
+license = "MIT"
+readme = "README.md"
+dependencies = [
+    'tqdm',
+    'httpx',
+    'onnx>=1.19.0',
+    'onnxruntime-gpu>=1.23.0',
+    "media-toolkit>=00.02.18"
+]
+
+[project.urls]
+Repository = "https://github.com/nemishsapara69/face2face-ai-web-app"
+Homepage = "https://github.com/nemishsapara69"
+
+[project.optional-dependencies]
+full = [
+	"fast-task-api>=1.2.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["face2face*"]
+exclude = ["face2face_env*", "test*"]
